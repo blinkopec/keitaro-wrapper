@@ -17,3 +17,7 @@ venv/
 
 # OS
 .DS_Store
+
+# Build caches
+.uv-cache/
+.docker-buildx/
